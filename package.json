@@ -14,7 +14,7 @@
   "homepage": "https://github.com/E2N/validators",
   "license": "MIT",
   "devDependencies": {
-    "jest": "^29.7.0",
+    "jest": "^30.3.0",
     "jsdoc": "^4.0.2"
   },
   "scripts": {
